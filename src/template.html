@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>📝 TodoList</h1>
+            </div>
+            <nav>
+                <button id="home-btn" class="nav-btn active">Home</button>
+                <button id="projects-btn" class="nav-btn">Projects</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="tasks-section">
+                <div class="section-header">
+                    <h2>Your Tasks</h2>
+                    <button id="add-task-btn" class="add-btn">
+                        <span>+</span> Add Task
+                    </button>
+                </div>
+                <div id="list-task" class="task-list">
+                    <!-- Tasks will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for adding/editing tasks -->
+    <div id="task-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Add New Task</h2>
+                <button id="close-modal" class="close-btn">&times;</button>
+            </div>
+            <form id="task-form">
+                <div class="form-group">
+                    <label for="tname">Title</label>
+                    <input type="text" id="tname" placeholder="Enter task title" required>
+                </div>
+                <div class="form-group">
+                    <label for="desc">Description</label>
+                    <textarea id="desc" placeholder="Enter task description" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tdate">Due Date</label>
+                        <input type="date" id="tdate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority">
+                            <option value="LOW">Low</option>
+                            <option value="MEDIUM" selected>Medium</option>
+                            <option value="HIGH">High</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="status">
+                        <span class="checkmark"></span>
+                        Mark as completed
+                    </label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="cancel-btn" class="btn-secondary">Cancel</button>
+                    <button type="submit" id="on-save" class="btn-primary">Save Task</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
